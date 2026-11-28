@@ -1,0 +1,380 @@
+Statistique train
+(89996, 11)
+<class 'pandas.DataFrame'>
+RangeIndex: 89996 entries, 0 to 89995
+Data columns (total 11 columns):
+ #   Column            Non-Null Count  Dtype  
+---  ------            --------------  -----  
+ 0   Mean_R            89996 non-null  float64
+ 1   Mean_G            89996 non-null  float64
+ 2   Mean_B            89996 non-null  float64
+ 3   Std_R             89996 non-null  float64
+ 4   Std_G             89996 non-null  float64
+ 5   Std_B             89996 non-null  float64
+ 6   GLCM_Contrast     89996 non-null  float64
+ 7   GLCM_Homogeneity  89996 non-null  float64
+ 8   GLCM_Energy       89996 non-null  float64
+ 9   Entropy           89996 non-null  float64
+ 10  Label             89996 non-null  int64  
+dtypes: float64(10), int64(1)
+memory usage: 7.6 MB
+None
+       Mean_R      Mean_G      Mean_B      Std_R      Std_G      Std_B  GLCM_Contrast  GLCM_Homogeneity  GLCM_Energy   Entropy  Label
+0  219.123230  204.602356  224.745911   9.702289  14.689524  10.646673      43.918061          0.587655     0.225129  2.598513      0
+1  190.225464  141.376282  185.117310  29.745364  41.424646  30.817207     387.433255          0.079579     0.012849  5.012499      4
+2  212.685913  158.631531  197.027405  20.735711  27.362423  20.026723     403.284203          0.077923     0.018169  4.498131      7
+3  210.834229  135.330627  181.737732  24.890365  30.633073  22.051697     333.727854          0.085403     0.017438  4.665757      5
+4  208.753723  157.182495  195.337891  28.881961  47.766020  31.337311     615.882505          0.083255     0.015124  5.011620      5
+             Mean_R        Mean_G        Mean_B         Std_R         Std_G         Std_B  GLCM_Contrast  GLCM_Homogeneity   GLCM_Energy       Entropy         Label
+count  89996.000000  89996.000000  89996.000000  89996.000000  89996.000000  89996.000000   89996.000000      89996.000000  89996.000000  89996.000000  89996.000000
+mean     188.833779    135.904628    179.979814     28.823191     37.576513     27.462600     417.219077          0.183430      0.067712      4.459129      4.117616
+std       24.152516     34.057122     24.091378     10.580143     14.976698     10.184395     275.268689          0.194050      0.134837      0.906758      2.625860
+min        9.563171      0.710022      8.412231      0.302545      0.649726      0.509391       0.275591          0.030079      0.008922      0.074514      0.000000
+25%      178.341400    116.866028    167.805511     23.655738     29.242793     21.828431     212.978992          0.072247      0.012925      4.354924      2.000000
+50%      192.400330    131.773407    179.306549     30.231086     38.790948     28.160929     374.176212          0.096989      0.016501      4.828457      4.000000
+75%      204.535355    153.109406    193.187088     35.651385     47.837357     34.332465     599.785787          0.171263      0.037972      5.009803      6.000000
+max      250.940613    241.804138    254.911987     82.549772     87.949392     87.118459    1678.846149          0.992729      0.989974      5.384989      8.000000
+Mean_R              0
+Mean_G              0
+Mean_B              0
+Std_R               0
+Std_G               0
+Std_B               0
+GLCM_Contrast       0
+GLCM_Homogeneity    0
+GLCM_Energy         0
+Entropy             0
+Label               0
+dtype: int64
+Statistique test
+(7180, 11)
+<class 'pandas.DataFrame'>
+RangeIndex: 7180 entries, 0 to 7179
+Data columns (total 11 columns):
+ #   Column            Non-Null Count  Dtype  
+---  ------            --------------  -----  
+ 0   Mean_R            7180 non-null   float64
+ 1   Mean_G            7180 non-null   float64
+ 2   Mean_B            7180 non-null   float64
+ 3   Std_R             7180 non-null   float64
+ 4   Std_G             7180 non-null   float64
+ 5   Std_B             7180 non-null   float64
+ 6   GLCM_Contrast     7180 non-null   float64
+ 7   GLCM_Homogeneity  7180 non-null   float64
+ 8   GLCM_Energy       7180 non-null   float64
+ 9   Entropy           7180 non-null   float64
+ 10  Label             7180 non-null   int64  
+dtypes: float64(10), int64(1)
+memory usage: 617.2 KB
+None
+       Mean_R      Mean_G      Mean_B      Std_R      Std_G      Std_B  GLCM_Contrast  GLCM_Homogeneity  GLCM_Energy   Entropy  Label
+0  166.225952   98.011658  149.273804  38.741328  45.532956  35.337814     356.451156          0.093645     0.013990  5.019563      8
+1  186.964417  144.304199  187.276245  34.082927  44.160808  30.847201     734.545091          0.071201     0.011894  5.038913      4
+2  204.279602  169.751831  201.877014  24.717414  34.629841  24.904230     146.673659          0.144860     0.020421  4.720194      4
+3  189.328247  130.085754  174.024414  41.024208  54.304252  39.132115     700.581693          0.068487     0.011327  5.198705      8
+4  207.835754  176.356384  203.837585  38.562525  56.637853  41.953884     238.419291          0.147543     0.021433  4.878501      4
+            Mean_R       Mean_G       Mean_B        Std_R        Std_G        Std_B  GLCM_Contrast  GLCM_Homogeneity  GLCM_Energy      Entropy        Label
+count  7180.000000  7180.000000  7180.000000  7180.000000  7180.000000  7180.000000    7180.000000       7180.000000  7180.000000  7180.000000  7180.000000
+mean    185.345455   136.513201   180.843816    29.771519    39.150086    28.507859     383.540530          0.210941     0.077433     4.364518     3.869638
+std      30.316757    42.246341    30.878738    11.439312    16.652411    11.512181     295.192875          0.193781     0.122142     0.922878     2.841693
+min      79.717957     2.875244    80.914490     1.743134     1.934547     1.353810       2.848671          0.036496     0.008966     0.825644     0.000000
+25%     172.076599   105.448334   159.128387    24.043522    29.878654    21.742074     190.054934          0.075660     0.013592     3.911415     1.000000
+50%     187.554535   130.371368   179.027008    30.746250    39.881828    28.843798     317.335415          0.103121     0.018011     4.758790     4.000000
+75%     205.728958   163.714157   202.098358    38.300082    51.324269    37.356674     510.732391          0.357016     0.106759     5.012730     6.000000
+max     241.810669   237.283813   254.916443    63.942243    90.934289    67.056372    1683.271592          0.898543     0.820533     5.318982     8.000000
+Mean_R              0
+Mean_G              0
+Mean_B              0
+Std_R               0
+Std_G               0
+Std_B               0
+GLCM_Contrast       0
+GLCM_Homogeneity    0
+GLCM_Energy         0
+Entropy             0
+Label               0
+dtype: int64
+Statistique validation
+(10004, 11)
+<class 'pandas.DataFrame'>
+RangeIndex: 10004 entries, 0 to 10003
+Data columns (total 11 columns):
+ #   Column            Non-Null Count  Dtype  
+---  ------            --------------  -----  
+ 0   Mean_R            10004 non-null  float64
+ 1   Mean_G            10004 non-null  float64
+ 2   Mean_B            10004 non-null  float64
+ 3   Std_R             10004 non-null  float64
+ 4   Std_G             10004 non-null  float64
+ 5   Std_B             10004 non-null  float64
+ 6   GLCM_Contrast     10004 non-null  float64
+ 7   GLCM_Homogeneity  10004 non-null  float64
+ 8   GLCM_Energy       10004 non-null  float64
+ 9   Entropy           10004 non-null  float64
+ 10  Label             10004 non-null  int64  
+dtypes: float64(10), int64(1)
+memory usage: 859.8 KB
+None
+       Mean_R      Mean_G      Mean_B      Std_R      Std_G      Std_B  GLCM_Contrast  GLCM_Homogeneity  GLCM_Energy   Entropy  Label
+0  193.831238  107.847534  199.975281  26.255178  29.719419  26.737241     157.913939          0.109106     0.018752  4.686510      5
+1  226.735901  209.092651  227.358398  24.047479  37.086227  24.301383     191.339259          0.367817     0.087005  4.029430      0
+2  236.915405  220.878174  235.866394   3.358891   6.787201   5.132215      12.057702          0.866598     0.753974  1.033733      1
+3  205.289612  146.405334  190.174316  30.177008  48.413684  33.051769     486.603285          0.097182     0.016782  5.032227      7
+4  237.009277  220.943542  235.864319   0.715967   2.425335   1.952834       2.917507          0.853863     0.731576  1.022570      1
+             Mean_R        Mean_G        Mean_B         Std_R         Std_G         Std_B  GLCM_Contrast  GLCM_Homogeneity   GLCM_Energy       Entropy         Label
+count  10004.000000  10004.000000  10004.000000  10004.000000  10004.000000  10004.000000   10004.000000      10004.000000  10004.000000  10004.000000  10004.000000
+mean     189.070248    136.298127    180.263914     28.873058     37.725849     27.555781     417.056205          0.186187      0.070388      4.453393      4.117553
+std       23.964114     34.117966     24.030324     10.563006     14.930079     10.139400     276.458055          0.198303      0.139799      0.924085      2.625892
+min       77.427795      3.334412     78.811279      0.387203      0.776759      0.677217       0.513103          0.034157      0.008874      0.116946      0.000000
+25%      178.420776    117.190170    167.967056     23.804745     29.404517     22.114610     209.826726          0.072190      0.012922      4.350683      2.000000
+50%      192.543701    131.676819    179.353790     30.405881     38.902770     28.300836     374.323819          0.097115      0.016482      4.835253      4.000000
+75%      204.595245    153.877762    193.618546     35.694851     48.111490     34.524524     602.572266          0.170835      0.038626      5.008799      6.000000
+max      247.283081    239.945129    254.571045     67.996784     76.644697     68.520705    1502.029774          0.989002      0.984438      5.359164      8.000000
+Mean_R              0
+Mean_G              0
+Mean_B              0
+Std_R               0
+Std_G               0
+Std_B               0
+GLCM_Contrast       0
+GLCM_Homogeneity    0
+GLCM_Energy         0
+Entropy             0
+Label               0
+dtype: int64
+(89996, 10)
+(10004, 10)
+(7180, 10)
+Best params: {'knn__metric': 'manhattan', 'knn__n_neighbors': 6, 'knn__weights': 'distance'}
+Best CV score: 0.8520726606375227
+              precision    recall  f1-score   support
+
+           0       0.99      0.98      0.98      1041
+           1       1.00      0.99      0.99      1057
+           2       0.84      0.75      0.79      1152
+           3       0.93      0.96      0.94      1156
+           4       0.84      0.80      0.82       890
+           5       0.87      0.85      0.86      1354
+           6       0.72      0.81      0.76       877
+           7       0.75      0.73      0.74      1045
+           8       0.78      0.84      0.81      1432
+
+    accuracy                           0.86     10004
+   macro avg       0.86      0.86      0.86     10004
+weighted avg       0.86      0.86      0.86     10004
+
+Meilleur Paramètres: {'criterion': 'gini', 'max_depth': 20, 'min_samples_split': 2, 'splitter': 'best'}
+              precision    recall  f1-score   support
+
+           0       0.96      0.96      0.96      1041
+           1       0.98      0.98      0.98      1057
+           2       0.69      0.65      0.67      1152
+           3       0.90      0.91      0.91      1156
+           4       0.76      0.74      0.75       890
+           5       0.80      0.77      0.78      1354
+           6       0.66      0.70      0.68       877
+           7       0.60      0.64      0.62      1045
+           8       0.73      0.73      0.73      1432
+
+    accuracy                           0.79     10004
+   macro avg       0.79      0.79      0.79     10004
+weighted avg       0.79      0.79      0.79     10004
+
+Fitting 10 folds for each of 15 candidates, totalling 150 fits
+[CV] END .....................svc__C=0.1, svc__kernel=linear; total time= 1.2min
+[CV] END .....................svc__C=0.1, svc__kernel=linear; total time= 1.2min
+[CV] END .....................svc__C=0.1, svc__kernel=linear; total time= 1.2min
+[CV] END .....................svc__C=0.1, svc__kernel=linear; total time= 1.2min
+[CV] END .....................svc__C=0.1, svc__kernel=linear; total time= 1.1min
+[CV] END .....................svc__C=0.1, svc__kernel=linear; total time= 1.1min
+[CV] END .....................svc__C=0.1, svc__kernel=linear; total time= 1.1min
+[CV] END .....................svc__C=0.1, svc__kernel=linear; total time= 1.1min
+[CV] END .....................svc__C=0.1, svc__kernel=linear; total time= 1.1min
+[CV] END .....................svc__C=0.1, svc__kernel=linear; total time= 1.1min
+[CV] END .......................svc__C=1, svc__kernel=linear; total time= 1.3min
+[CV] END .......................svc__C=1, svc__kernel=linear; total time= 1.2min
+[CV] END .......................svc__C=1, svc__kernel=linear; total time= 1.2min
+[CV] END .......................svc__C=1, svc__kernel=linear; total time= 1.2min
+[CV] END .......................svc__C=1, svc__kernel=linear; total time= 1.3min
+[CV] END .......................svc__C=1, svc__kernel=linear; total time= 1.3min
+[CV] END .......................svc__C=1, svc__kernel=linear; total time= 1.3min
+[CV] END .......................svc__C=1, svc__kernel=linear; total time= 1.3min
+[CV] END .......................svc__C=1, svc__kernel=linear; total time= 1.3min
+[CV] END .......................svc__C=1, svc__kernel=linear; total time= 1.3min
+[CV] END ......................svc__C=10, svc__kernel=linear; total time= 2.8min
+[CV] END ......................svc__C=10, svc__kernel=linear; total time= 2.8min
+[CV] END ......................svc__C=10, svc__kernel=linear; total time= 7.9min
+[CV] END ......................svc__C=10, svc__kernel=linear; total time= 7.9min
+[CV] END ......................svc__C=10, svc__kernel=linear; total time= 8.9min
+[CV] END ......................svc__C=10, svc__kernel=linear; total time= 9.0min
+[CV] END ......................svc__C=10, svc__kernel=linear; total time= 2.2min
+[CV] END ......................svc__C=10, svc__kernel=linear; total time= 2.2min
+[CV] END ......................svc__C=10, svc__kernel=linear; total time= 2.1min
+[CV] END ......................svc__C=10, svc__kernel=linear; total time= 2.2min
+[CV] END ......svc__C=0.1, svc__gamma=scale, svc__kernel=rbf; total time= 8.9min
+[CV] END ......svc__C=0.1, svc__gamma=scale, svc__kernel=rbf; total time= 8.9min
+[CV] END ......svc__C=0.1, svc__gamma=scale, svc__kernel=rbf; total time= 9.7min
+[CV] END ......svc__C=0.1, svc__gamma=scale, svc__kernel=rbf; total time= 9.7min
+[CV] END ......svc__C=0.1, svc__gamma=scale, svc__kernel=rbf; total time=12.6min
+[CV] END ......svc__C=0.1, svc__gamma=scale, svc__kernel=rbf; total time=12.4min
+[CV] END ......svc__C=0.1, svc__gamma=scale, svc__kernel=rbf; total time= 7.6min
+[CV] END ......svc__C=0.1, svc__gamma=scale, svc__kernel=rbf; total time= 7.6min
+[CV] END ......svc__C=0.1, svc__gamma=scale, svc__kernel=rbf; total time= 6.2min
+[CV] END ......svc__C=0.1, svc__gamma=scale, svc__kernel=rbf; total time= 6.1min
+[CV] END ........svc__C=0.1, svc__gamma=0.1, svc__kernel=rbf; total time= 4.8min
+[CV] END ........svc__C=0.1, svc__gamma=0.1, svc__kernel=rbf; total time= 4.8min
+[CV] END ........svc__C=0.1, svc__gamma=0.1, svc__kernel=rbf; total time= 4.9min
+[CV] END ........svc__C=0.1, svc__gamma=0.1, svc__kernel=rbf; total time= 4.9min
+[CV] END ........svc__C=0.1, svc__gamma=0.1, svc__kernel=rbf; total time= 3.0min
+[CV] END ........svc__C=0.1, svc__gamma=0.1, svc__kernel=rbf; total time= 3.0min
+[CV] END ........svc__C=0.1, svc__gamma=0.1, svc__kernel=rbf; total time= 1.6min
+[CV] END ........svc__C=0.1, svc__gamma=0.1, svc__kernel=rbf; total time= 1.7min
+[CV] END ........svc__C=0.1, svc__gamma=0.1, svc__kernel=rbf; total time= 4.3min
+[CV] END ........svc__C=0.1, svc__gamma=0.1, svc__kernel=rbf; total time= 4.4min
+[CV] END .......svc__C=0.1, svc__gamma=0.01, svc__kernel=rbf; total time= 5.1min
+[CV] END .......svc__C=0.1, svc__gamma=0.01, svc__kernel=rbf; total time= 5.0min
+[CV] END .......svc__C=0.1, svc__gamma=0.01, svc__kernel=rbf; total time= 2.6min
+[CV] END .......svc__C=0.1, svc__gamma=0.01, svc__kernel=rbf; total time= 2.6min
+[CV] END .......svc__C=0.1, svc__gamma=0.01, svc__kernel=rbf; total time= 2.3min
+[CV] END .......svc__C=0.1, svc__gamma=0.01, svc__kernel=rbf; total time= 2.3min
+[CV] END .......svc__C=0.1, svc__gamma=0.01, svc__kernel=rbf; total time=11.2min
+[CV] END .......svc__C=0.1, svc__gamma=0.01, svc__kernel=rbf; total time=11.2min
+[CV] END .......svc__C=0.1, svc__gamma=0.01, svc__kernel=rbf; total time= 3.6min
+[CV] END .......svc__C=0.1, svc__gamma=0.01, svc__kernel=rbf; total time= 3.7min
+[CV] END ......svc__C=0.1, svc__gamma=0.001, svc__kernel=rbf; total time= 4.3min
+[CV] END ......svc__C=0.1, svc__gamma=0.001, svc__kernel=rbf; total time= 4.3min
+[CV] END ......svc__C=0.1, svc__gamma=0.001, svc__kernel=rbf; total time= 3.3min
+[CV] END ......svc__C=0.1, svc__gamma=0.001, svc__kernel=rbf; total time= 3.3min
+[CV] END ......svc__C=0.1, svc__gamma=0.001, svc__kernel=rbf; total time=36.7min
+[CV] END ......svc__C=0.1, svc__gamma=0.001, svc__kernel=rbf; total time=36.6min
+[CV] END ......svc__C=0.1, svc__gamma=0.001, svc__kernel=rbf; total time=26.9min
+[CV] END ......svc__C=0.1, svc__gamma=0.001, svc__kernel=rbf; total time=26.9min
+[CV] END ......svc__C=0.1, svc__gamma=0.001, svc__kernel=rbf; total time= 3.3min
+[CV] END ......svc__C=0.1, svc__gamma=0.001, svc__kernel=rbf; total time= 3.3min
+[CV] END ........svc__C=1, svc__gamma=scale, svc__kernel=rbf; total time=  57.5s
+[CV] END ........svc__C=1, svc__gamma=scale, svc__kernel=rbf; total time=  57.6s
+[CV] END ........svc__C=1, svc__gamma=scale, svc__kernel=rbf; total time=  56.4s
+[CV] END ........svc__C=1, svc__gamma=scale, svc__kernel=rbf; total time=  56.7s
+[CV] END ........svc__C=1, svc__gamma=scale, svc__kernel=rbf; total time=  56.1s
+[CV] END ........svc__C=1, svc__gamma=scale, svc__kernel=rbf; total time=20.7min
+[CV] END ........svc__C=1, svc__gamma=scale, svc__kernel=rbf; total time=21.0min
+[CV] END ........svc__C=1, svc__gamma=scale, svc__kernel=rbf; total time= 1.2min
+[CV] END ........svc__C=1, svc__gamma=scale, svc__kernel=rbf; total time= 1.1min
+[CV] END ........svc__C=1, svc__gamma=scale, svc__kernel=rbf; total time= 1.1min
+[CV] END ..........svc__C=1, svc__gamma=0.1, svc__kernel=rbf; total time= 1.1min
+[CV] END ..........svc__C=1, svc__gamma=0.1, svc__kernel=rbf; total time= 1.1min
+[CV] END ..........svc__C=1, svc__gamma=0.1, svc__kernel=rbf; total time= 1.1min
+[CV] END ..........svc__C=1, svc__gamma=0.1, svc__kernel=rbf; total time= 1.1min
+[CV] END ..........svc__C=1, svc__gamma=0.1, svc__kernel=rbf; total time= 1.1min
+[CV] END ..........svc__C=1, svc__gamma=0.1, svc__kernel=rbf; total time= 1.2min
+[CV] END ..........svc__C=1, svc__gamma=0.1, svc__kernel=rbf; total time= 1.3min
+[CV] END ..........svc__C=1, svc__gamma=0.1, svc__kernel=rbf; total time= 1.3min
+[CV] END ..........svc__C=1, svc__gamma=0.1, svc__kernel=rbf; total time=15.6min
+[CV] END ..........svc__C=1, svc__gamma=0.1, svc__kernel=rbf; total time=15.8min
+[CV] END .........svc__C=1, svc__gamma=0.01, svc__kernel=rbf; total time= 2.4min
+[CV] END .........svc__C=1, svc__gamma=0.01, svc__kernel=rbf; total time= 2.3min
+[CV] END .........svc__C=1, svc__gamma=0.01, svc__kernel=rbf; total time= 2.1min
+[CV] END .........svc__C=1, svc__gamma=0.01, svc__kernel=rbf; total time= 2.1min
+[CV] END .........svc__C=1, svc__gamma=0.01, svc__kernel=rbf; total time= 2.1min
+[CV] END .........svc__C=1, svc__gamma=0.01, svc__kernel=rbf; total time= 2.1min
+[CV] END .........svc__C=1, svc__gamma=0.01, svc__kernel=rbf; total time= 2.0min
+[CV] END .........svc__C=1, svc__gamma=0.01, svc__kernel=rbf; total time= 2.0min
+[CV] END .........svc__C=1, svc__gamma=0.01, svc__kernel=rbf; total time= 1.9min
+[CV] END .........svc__C=1, svc__gamma=0.01, svc__kernel=rbf; total time= 1.9min
+[CV] END ........svc__C=1, svc__gamma=0.001, svc__kernel=rbf; total time= 3.3min
+[CV] END ........svc__C=1, svc__gamma=0.001, svc__kernel=rbf; total time= 3.3min
+[CV] END ........svc__C=1, svc__gamma=0.001, svc__kernel=rbf; total time= 6.5min
+[CV] END ........svc__C=1, svc__gamma=0.001, svc__kernel=rbf; total time= 6.5min
+[CV] END ........svc__C=1, svc__gamma=0.001, svc__kernel=rbf; total time= 2.6min
+[CV] END ........svc__C=1, svc__gamma=0.001, svc__kernel=rbf; total time= 2.6min
+[CV] END ........svc__C=1, svc__gamma=0.001, svc__kernel=rbf; total time=15.1min
+[CV] END ........svc__C=1, svc__gamma=0.001, svc__kernel=rbf; total time=15.1min
+[CV] END ........svc__C=1, svc__gamma=0.001, svc__kernel=rbf; total time= 2.4min
+[CV] END ........svc__C=1, svc__gamma=0.001, svc__kernel=rbf; total time= 2.4min
+[CV] END .......svc__C=10, svc__gamma=scale, svc__kernel=rbf; total time= 1.2min
+[CV] END .......svc__C=10, svc__gamma=scale, svc__kernel=rbf; total time= 1.2min
+[CV] END .......svc__C=10, svc__gamma=scale, svc__kernel=rbf; total time=  41.6s
+[CV] END .......svc__C=10, svc__gamma=scale, svc__kernel=rbf; total time=  42.1s
+[CV] END .......svc__C=10, svc__gamma=scale, svc__kernel=rbf; total time=  42.0s
+[CV] END .......svc__C=10, svc__gamma=scale, svc__kernel=rbf; total time=  42.4s
+[CV] END .......svc__C=10, svc__gamma=scale, svc__kernel=rbf; total time=  41.3s
+[CV] END .......svc__C=10, svc__gamma=scale, svc__kernel=rbf; total time=  41.3s
+[CV] END .......svc__C=10, svc__gamma=scale, svc__kernel=rbf; total time=  41.0s
+[CV] END .......svc__C=10, svc__gamma=scale, svc__kernel=rbf; total time=  41.4s
+[CV] END .........svc__C=10, svc__gamma=0.1, svc__kernel=rbf; total time=  41.2s
+[CV] END .........svc__C=10, svc__gamma=0.1, svc__kernel=rbf; total time=  40.9s
+[CV] END .........svc__C=10, svc__gamma=0.1, svc__kernel=rbf; total time=  41.1s
+[CV] END .........svc__C=10, svc__gamma=0.1, svc__kernel=rbf; total time=  42.0s
+[CV] END .........svc__C=10, svc__gamma=0.1, svc__kernel=rbf; total time=49.6min
+[CV] END .........svc__C=10, svc__gamma=0.1, svc__kernel=rbf; total time=49.7min
+[CV] END .........svc__C=10, svc__gamma=0.1, svc__kernel=rbf; total time=  46.2s
+[CV] END .........svc__C=10, svc__gamma=0.1, svc__kernel=rbf; total time=  43.6s
+[CV] END .........svc__C=10, svc__gamma=0.1, svc__kernel=rbf; total time=  49.5s
+[CV] END .........svc__C=10, svc__gamma=0.1, svc__kernel=rbf; total time=  55.3s
+[CV] END ........svc__C=10, svc__gamma=0.01, svc__kernel=rbf; total time= 1.6min
+[CV] END ........svc__C=10, svc__gamma=0.01, svc__kernel=rbf; total time= 1.6min
+[CV] END ........svc__C=10, svc__gamma=0.01, svc__kernel=rbf; total time= 1.2min
+[CV] END ........svc__C=10, svc__gamma=0.01, svc__kernel=rbf; total time= 1.2min
+[CV] END ........svc__C=10, svc__gamma=0.01, svc__kernel=rbf; total time= 1.2min
+[CV] END ........svc__C=10, svc__gamma=0.01, svc__kernel=rbf; total time= 1.1min
+[CV] END ........svc__C=10, svc__gamma=0.01, svc__kernel=rbf; total time= 1.1min
+[CV] END ........svc__C=10, svc__gamma=0.01, svc__kernel=rbf; total time= 1.1min
+[CV] END ........svc__C=10, svc__gamma=0.01, svc__kernel=rbf; total time= 1.1min
+[CV] END ........svc__C=10, svc__gamma=0.01, svc__kernel=rbf; total time= 1.1min
+[CV] END .......svc__C=10, svc__gamma=0.001, svc__kernel=rbf; total time= 1.8min
+[CV] END .......svc__C=10, svc__gamma=0.001, svc__kernel=rbf; total time= 1.8min
+[CV] END .......svc__C=10, svc__gamma=0.001, svc__kernel=rbf; total time= 1.8min
+[CV] END .......svc__C=10, svc__gamma=0.001, svc__kernel=rbf; total time= 1.8min
+[CV] END .......svc__C=10, svc__gamma=0.001, svc__kernel=rbf; total time= 1.8min
+[CV] END .......svc__C=10, svc__gamma=0.001, svc__kernel=rbf; total time= 1.8min
+[CV] END .......svc__C=10, svc__gamma=0.001, svc__kernel=rbf; total time= 1.7min
+[CV] END .......svc__C=10, svc__gamma=0.001, svc__kernel=rbf; total time= 1.8min
+[CV] END .......svc__C=10, svc__gamma=0.001, svc__kernel=rbf; total time= 1.7min
+[CV] END .......svc__C=10, svc__gamma=0.001, svc__kernel=rbf; total time= 1.7min
+Best params: {'svc__C': 10, 'svc__gamma': 'scale', 'svc__kernel': 'rbf'}
+Best CV score: 0.8690164014357938
+              precision    recall  f1-score   support
+
+           0       0.99      0.99      0.99      1041
+           1       1.00      1.00      1.00      1057
+           2       0.82      0.73      0.77      1152
+           3       0.97      0.96      0.97      1156
+           4       0.86      0.87      0.86       890
+           5       0.86      0.86      0.86      1354
+           6       0.81      0.80      0.80       877
+           7       0.74      0.77      0.75      1045
+           8       0.83      0.88      0.85      1432
+
+    accuracy                           0.87     10004
+   macro avg       0.87      0.87      0.87     10004
+weighted avg       0.87      0.87      0.87     10004
+
+Fitting 5 folds for each of 20 candidates, totalling 100 fits
+Best parameters:
+{'criterion': 'gini', 'max_depth': 40, 'max_features': 'sqrt', 'min_samples_leaf': 2, 'min_samples_split': 4, 'n_estimators': 314}
+
+Best CV f1_macro:
+0.8623983886395908
+
+Classification Report:
+              precision    recall  f1-score   support
+
+           0       0.98      0.98      0.98      1041
+           1       0.99      0.99      0.99      1057
+           2       0.87      0.74      0.80      1152
+           3       0.94      0.96      0.95      1156
+           4       0.86      0.82      0.84       890
+           5       0.87      0.87      0.87      1354
+           6       0.78      0.81      0.79       877
+           7       0.76      0.78      0.77      1045
+           8       0.81      0.86      0.84      1432
+
+    accuracy                           0.87     10004
+   macro avg       0.87      0.87      0.87     10004
+weighted avg       0.87      0.87      0.87     10004
+
+          Modele  F1_macro_CV  F1_macro_validation  Accuracy_validation
+0            KNN       0.8521               0.8557               0.8565
+1  Decision Tree       0.7908               0.7870               0.7870
+2            SVM       0.8690               0.8728               0.8733
+3  Random Forest       0.8624               0.8697               0.8707
