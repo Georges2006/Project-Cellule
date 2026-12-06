@@ -1,0 +1,28 @@
+# Python virtual environment
+.venv_rag/
+.venv/
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Generated FAISS indexes
+LLM_RAG/vector_store/
+LLM_RAG/vector_store_baseline/
+
+# Scientific documents
+LLM_RAG/documents/*.pdf
+LLM_RAG/documents/*.html
+
+# Environment variables and secrets
+.env
+.env.*
+
+# Temporary files
+*.tmp
+*.log
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
