@@ -462,13 +462,15 @@ def run_question(question, ctx):
 class _ClassifyArgs(BaseModel):
     model_config = ConfigDict(arbitrary_types_allowed=True)
     image: Any = Field(description="PIL image of a colorectal histology patch")
-    ml_name: str | None = Field(default=None, description="Traditional ML baseline: SVM, Random Forest, KNN or Decision Tree")
+    ml_name: str | None = Field(
+        default=None, description="Traditional ML baseline: SVM, Random Forest, KNN or Decision Tree")
 
 
 class _GenerateArgs(BaseModel):
     prompt: str = Field(description="Text prompt containing exactly one PathMNIST class name")
     seed: int | None = Field(default=None, description="Random seed (None for a random sample)")
-    ml_name: str | None = Field(default=None, description="Traditional ML baseline used to classify the generated image")
+    ml_name: str | None = Field(
+        default=None, description="Traditional ML baseline used to classify the generated image")
 
 
 class _AskArgs(BaseModel):
@@ -503,14 +505,17 @@ def _generate_patch(prompt, seed=None, ml_name=None):
 
 # Relevance guard. The local LLM (qwen2.5:3b) sometimes answers outside the documents despite its
 # prompt (for example "capital of France" -> "Paris"). Before calling the RAG, check that the question
-# is close to the knowledge base (L2 distance of the best FAISS passage; calibrated on 25 questions:
-# in-domain <= 0.76, out-of-domain >= 0.98) or that it mentions a class or a domain term.
+# is close to the knowledge base (L2 distance of the best FAISS passage) or that it mentions a class or
+# a domain term. The threshold was set on about 25 test questions: in-domain questions scored 0.76 at most
+# and out-of-domain ones 0.98 at least. Very short questions such as "What does TUM mean?" score higher,
+# which is why the keyword rule exists.
 RELEVANCE_MAX_DISTANCE = 0.9
 OFF_TOPIC_MESSAGE = ("This question is outside the scope of the knowledge base (colorectal histology and PathMNIST). "
                      "No answer is generated, to avoid an unsupported statement.")
 _DOMAIN_NAMES = re.compile(
     r"\b(?:" + "|".join(re.escape(c.lower()) for c in CLASS_NAMES) +
-    r"|pathmnist|medmnist|histolog\w*|colorectal|kather|tissues?|cells?|patch(?:es)?|classif\w*|predict\w*|confus\w*)\b",
+    r"|pathmnist|medmnist|histolog\w*|colorectal|kather|tissues?|cells?|patch(?:es)?"
+    r"|classif\w*|predict\w*|confus\w*)\b",
     re.I)
 _DOMAIN_ABBR = re.compile(r"\b(?:" + "|".join(CLASS_ABBR) + r")\b")  # case-sensitive: "BACK" is not "back"
 
@@ -544,7 +549,7 @@ def _ask_domain_question(question, ctx=None):
 TOOLS: dict[str, StructuredTool] = {t.name: t for t in (
     StructuredTool.from_function(
         func=_classify_image, name="classify_image", args_schema=_ClassifyArgs,
-        description="Classify a histology image with the traditional ML baseline, the CNN and the ResNet-18, and compare them."),
+        description="Classify a histology image with the ML baseline, the CNN and the ResNet-18, and compare them."),
     StructuredTool.from_function(
         func=_generate_patch, name="generate_patch", args_schema=_GenerateArgs,
         description="Generate a synthetic histology patch of a given class with the GAN, then classify it."),
@@ -594,10 +599,9 @@ def _plan_step(req: dict) -> dict:
 
 def _execute_step(state: dict) -> dict:
     out = {"trace": list(state["trace"]), "ctx": state.get("ctx"), "image": None,
-           "predictions": "", "answer": "", "sources": "", "ok": True}
+           "predictions": "", "answer": "", "sources": ""}
     if not state["plan"]:
         out["trace"].append("Provide an image and/or a text.")
-        out["ok"] = False
         return out
     ml_name, text = state.get("ml_name"), (state.get("text") or "").strip()
     for tool in state["plan"]:
@@ -610,7 +614,6 @@ def _execute_step(state: dict) -> dict:
             res, err = call_tool(tool, question=text, ctx=out["ctx"])
         if err:  # stop here: no conclusion is drawn from a failed step
             out["trace"].append(f"`{tool}` failed: {err}")
-            out["ok"] = False
             break
         if tool == "classify_image":
             out["ctx"], out["predictions"] = res["ctx"], _predictions_md(res["results"])
@@ -740,7 +743,8 @@ with gr.Blocks(title="PathMNIST Assistant") as demo:
         with gr.Column(scale=1):
             c_question = gr.Textbox(
                 label="Question", lines=3,
-                placeholder="e.g. What are the typical features of this tissue? Leave empty for an automatic description.")
+                placeholder="e.g. What are the typical features of this tissue? "
+                            "Leave empty for an automatic description.")
             c_btn = gr.Button("Ask", variant="primary")
         with gr.Column(scale=2):
             c_answer = gr.Textbox(label="Answer", lines=7, interactive=False)
