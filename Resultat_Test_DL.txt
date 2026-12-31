@@ -1,0 +1,48 @@
+PathMNIST | Official test split | 7,180 RGB images (64 x 64) | 9 classes
+Checkpoints selected by validation macro-F1.
+
+Model        Accuracy    Macro-Precision    Macro-Recall    Macro-F1
+CNN            84.37%             79.89%          80.62%      79.41%
+ResNet-18      90.42%             87.35%          89.15%      88.02%
+
+
+===== CNN - TEST =====
+Script: evaluate_cnn.py
+Checkpoint: pathmnist-checkpoints/best_cnn_10epochs.pt (epoch 7)
+
+              precision    recall  f1-score   support
+
+           0     0.9555    0.9626    0.9590      1338
+           1     0.9538    1.0000    0.9764       847
+           2     0.5094    0.8761    0.6443       339
+           3     0.9121    0.9164    0.9142       634
+           4     0.9209    0.8889    0.9046      1035
+           5     0.7317    0.5068    0.5988       592
+           6     0.8528    0.7193    0.7804       741
+           7     0.4954    0.5131    0.5041       421
+           8     0.8581    0.8727    0.8653      1233
+
+    accuracy                         0.8437      7180
+   macro avg     0.7989    0.8062    0.7941      7180
+weighted avg     0.8527    0.8437    0.8435      7180
+
+
+===== ResNet-18 - TEST =====
+Script: evaluate_resnet18.py
+Checkpoint: pathmnist-checkpoints/best_resnet18.pt (fine-tuning epoch 4)
+
+              precision    recall  f1-score   support
+
+           0     0.9859    0.9439    0.9645      1338
+           1     0.9691    1.0000    0.9843       847
+           2     0.7864    0.9233    0.8494       339
+           3     0.9902    0.9527    0.9711       634
+           4     0.9767    0.8899    0.9312      1035
+           5     0.7190    0.6959    0.7073       592
+           6     0.8869    0.9528    0.9187       741
+           7     0.6041    0.7720    0.6778       421
+           8     0.9434    0.8929    0.9175      1233
+
+    accuracy                         0.9042      7180
+   macro avg     0.8735    0.8915    0.8802      7180
+weighted avg     0.9117    0.9042    0.9064      7180
