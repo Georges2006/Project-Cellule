@@ -1,0 +1,5 @@
+{
+  "_source": "Test-set results (7,180 images) from Resultat_Test_DL.txt; values are fractions",
+  "CNN": {"accuracy": 0.8437, "macro_precision": 0.7989, "macro_recall": 0.8062, "macro_f1": 0.7941},
+  "ResNet-18": {"accuracy": 0.9042, "macro_precision": 0.8735, "macro_recall": 0.8915, "macro_f1": 0.8802}
+}

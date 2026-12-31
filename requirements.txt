@@ -1,0 +1,20 @@
+# Python 3.12 is required (gan_demo/pathmnist_generator.py uses 3.12 syntax).
+# On Intel Macs use torch==2.2.2 and torchvision==0.17.2 with numpy<2 and pandas<3.
+gradio>=6
+torch
+torchvision
+numpy
+pandas
+# Exact version: the .joblib models were saved with scikit-learn 1.9.1.
+scikit-learn==1.9.1
+scikit-image
+scipy
+joblib
+Pillow
+pydantic
+langchain
+langchain-core
+langchain-community
+langchain-ollama
+faiss-cpu
+pypdf
