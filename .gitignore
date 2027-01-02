@@ -13,7 +13,7 @@ LLM_RAG/vector_store/
 LLM_RAG/vector_store_baseline/
 
 # Scientific documents
-LLM_RAG/documents/*.pdf
+# LLM_RAG/documents/*.pdf
 LLM_RAG/documents/*.html
 
 # Environment variables and secrets
